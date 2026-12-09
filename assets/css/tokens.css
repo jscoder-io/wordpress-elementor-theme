@@ -1,0 +1,58 @@
+/**
+ * Firman Dev — Design System Tokens (Dark Tech Modern)
+ *
+ * @package FirmanDev
+ * @since   1.0.0
+ */
+
+:root {
+	/* Colors */
+	--fd-bg: #080c14;
+	--fd-bg-elevated: #0d1321;
+	--fd-surface: #111827;
+	--fd-surface-hover: #162033;
+	--fd-surface-glass: rgba(15, 23, 42, 0.78);
+	--fd-border: rgba(148, 163, 184, 0.16);
+	--fd-border-hover: rgba(34, 211, 238, 0.4);
+
+	--fd-text: #f1f5f9;
+	--fd-text-secondary: #cbd5e1;
+	--fd-text-muted: #94a3b8;
+
+	--fd-accent: #22d3ee;
+	--fd-accent-soft: rgba(34, 211, 238, 0.12);
+	--fd-accent-2: #10b981;
+	--fd-accent-2-soft: rgba(16, 185, 129, 0.14);
+	--fd-accent-ink: #04131a;
+
+	/* Typography */
+	--fd-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+	--fd-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+	--fd-text-xs: 0.75rem;
+	--fd-text-sm: 0.875rem;
+	--fd-text-base: 1rem;
+	--fd-text-lg: 1.125rem;
+	--fd-text-xl: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+	--fd-text-2xl: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);
+	--fd-text-hero: clamp(2.25rem, 1.65rem + 2.5vw, 3.75rem);
+
+	/* Layout & Spacing */
+	--fd-container: 1180px;
+	--fd-gutter: clamp(1.25rem, 3vw, 2rem);
+	--fd-section-y: clamp(4rem, 7vw, 6.25rem);
+	--fd-header-h: 76px;
+
+	/* Radius & Shadows */
+	--fd-radius-sm: 8px;
+	--fd-radius-md: 14px;
+	--fd-radius-lg: 20px;
+	--fd-radius-pill: 9999px;
+
+	--fd-shadow-card: 0 20px 45px -24px rgba(2, 6, 23, 0.85);
+	--fd-shadow-glow: 0 0 0 1px rgba(34, 211, 238, 0.25), 0 16px 40px -18px rgba(34, 211, 238, 0.35);
+
+	/* Motion */
+	--fd-ease: cubic-bezier(0.22, 1, 0.36, 1);
+	--fd-transition: 220ms var(--fd-ease);
+}
