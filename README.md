@@ -48,9 +48,9 @@ Designed with clean modular OOP PHP (`FirmanDev\` namespace), strict WordPress s
 ## Installation
 
 ### Option 1: Install via WordPress Admin (ZIP)
-1. Download or compress this repository as `firman-dev.zip`.
+1. Download `firman-dev-v1.0.0.zip` from [the release link](https://github.com/jscoder-io/wordpress-elementor-theme/releases/tag/v1.0.0).
 2. In WP Admin, go to **Appearance → Themes → Add New → Upload Theme**.
-3. Upload `firman-dev.zip`, click **Install Now**, then **Activate**.
+3. Upload `firman-dev-v1.0.0.zip`, click **Install Now**, then **Activate**.
 4. Ensure the **Elementor** plugin is installed and activated.
 
 ### Option 2: Install via Git (Local / DDEV / Staging)
